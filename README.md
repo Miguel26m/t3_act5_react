@@ -43,7 +43,7 @@ En la aplicación se usó useState en App.jsx para:
 
 ## Enlaces del Proyecto
 
-**d) Repositorio de GitHub:** [https://github.com/TU_USUARIO/t3_act5_react](https://github.com/Miguel26m/t3_act5_react)
+**d) Repositorio de GitHub:** [https://github.com/Miguel26m/t3_act5_react](https://github.com/Miguel26m/t3_act5_react)
 
-**e) Despliegue en GitHub Pages:** [https://TU_USUARIO.github.io/t3_act5_react/](https://miguel26m.github.io/t3_act5_react/)
+**e) Despliegue en GitHub Pages:** [https://miguel26m.github.io/t3_act5_react/](https://miguel26m.github.io/t3_act5_react/)
 
